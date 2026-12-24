@@ -114,3 +114,7 @@ MacBook Pro 14" M4 Pro / **24 GiB** — 全部实验都在这台机器上跑完�
 内存是比算力更硬的约束：14B 常驻 9.3 GiB + judge 2.5 GiB，
 所以架构上**模型不进 Pod**。哪些东西在 Apple Silicon 上测不了，
 诚实记录在 [`phase6-why.md` §6](docs/phase6-why.md)。
+
+## License
+
+MIT，见 [LICENSE](LICENSE)。

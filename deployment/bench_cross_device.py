@@ -31,7 +31,7 @@ memory-bandwidth-bound」，并据此预测了 14B 的解码速度（误差 10% 
 4. **预热** —— 首轮包含模型加载，必须丢弃（Phase 1 实测过冷/热会给出不同结果）。
 
     uv run deployment/bench_cross_device.py \
-        --local http://localhost:11434 --remote http://10.122.94.11:11434 \
+        --local http://localhost:11434 --remote http://<手机IP>:11434 \
         --model qwen3:4b --rounds 6
 """
 

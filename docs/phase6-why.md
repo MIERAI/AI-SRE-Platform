@@ -420,7 +420,7 @@ LLM 服务不能按 CPU 扩（Agent 在等远端推理时 CPU 几乎为零），
 ### ⚠️ 一条环境安全注意
 
 这台机器的 `kubectl` current-context 是
-**公司的 GKE staging 集群**（形如 `gke_<project>_<region>_<cluster>`）。
+**一个远程的 GKE 集群**（形如 `gke_<project>_<region>_<cluster>`）。
 本阶段全程用 `KUBECONFIG=/dev/null` 隔离，未向其发送任何写操作；
 后续起本地集群时也必须显式指定 context。
 
