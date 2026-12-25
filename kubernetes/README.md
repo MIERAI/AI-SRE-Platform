@@ -2,10 +2,10 @@
 
 ## ⚠️ 先看这条
 
-这台机器的 `kubectl` current-context 是**公司的 GKE staging 集群**
+这台机器的 `kubectl` current-context 是**一个远程的 GKE 集群**
 （形如 `gke_<project>_<region>_<cluster>`）。
 `kind create cluster` 默认会改写 `~/.kube/config` 并把 context 切走 ——
-之后很容易在以为是本地的情况下操作生产环境。
+之后很容易在以为是本地的情况下操作远程环境。
 
 **所以本地集群一律用独立的 kubeconfig：**
 

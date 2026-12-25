@@ -26,10 +26,10 @@ Phase 6 跨设备实验里，手机1 出现 ×1.22 的 TPOT 漂移，我判断�
 现在可以一边压测一边采温度，看衰减与温升是否真的对应。
 
     # 持续采集并暴露 /metrics（供 Prometheus 抓）
-    uv run deployment/phone_exporter.py --host 10.122.94.11 --port 9101
+    uv run deployment/phone_exporter.py --host <手机IP> --port 9101
 
     # 或者一次性采样（调试用）
-    uv run deployment/phone_exporter.py --host 10.122.94.11 --once
+    uv run deployment/phone_exporter.py --host <手机IP> --once
 """
 
 from __future__ import annotations

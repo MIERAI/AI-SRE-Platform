@@ -4,8 +4,8 @@
 #     KUBECONFIG=~/.kube/kind-sre.config kind create cluster --config kubernetes/kind-cluster.yaml
 #
 #   `kind create cluster` 默认会改写 ~/.kube/config 并把 current-context 切到 kind-xxx。
-#   这台机器的 current-context 是 **公司的 GKE staging 集群**
-#   （形如 gke_<project>_<region>_<cluster>）。被切走后很容易在以为是本地的情况下误操作生产环境。
+#   这台机器的 current-context 是 **一个远程的 GKE 集群**
+#   （形如 gke_<project>_<region>_<cluster>）。被切走后很容易在以为是本地的情况下误操作远程环境。
 #   独立文件既避免污染，也让「这是实验集群」这件事在命令行上显式可见。
 #
 # ⚑ **只要一个 control-plane 节点，不加 worker。**
